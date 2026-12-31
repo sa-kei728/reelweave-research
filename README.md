@@ -4,7 +4,14 @@
 
 One repository for research, know-how, and plans. The conclusions are used for the settings of the features of [reelweave](https://github.com/sa-kei728/reelweave).
 
-> The scope and the questions are decided. The research has not started yet.
+> The research is under way, one question at a time. The results so far are below (Japanese only).
+
+- [Questions and their answers](questions/): the audience of DDR videos, how to make short videos, existing tools, and tuning of VOICEVOX
+- Know-how: [short videos for people who do not play](knowledge/short-video-non-players.md), [tuning of VOICEVOX](knowledge/voicevox-comfort.md)
+- [Plan for DDR videos](plans/ddr.md)
+- [Decisions](docs/decisions/)
+
+To add to them, use these:
 
 - [How to write know-how](knowledge/README.md) (Japanese only)
 - [Template of a plan](plans/template.md) (Japanese only)

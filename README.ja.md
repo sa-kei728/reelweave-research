@@ -4,7 +4,14 @@
 
 調査、ノウハウ集、企画書を1つにまとめるリポジトリです。結論を、[reelweave](https://github.com/sa-kei728/reelweave)の機能の設定に使います。
 
-> 範囲と問いを決めた段階です。調査はまだ始めていません。
+> 調査を1問ずつ進めています。これまでの結果は次のとおりです。
+
+- [問いと答え](questions/): DDR動画を見る人、短い動画の作り方、既にあるツール、VOICEVOXの調整
+- ノウハウ: [遊ばない人に見てもらう短い動画](knowledge/short-video-non-players.md)、[VOICEVOXの調整](knowledge/voicevox-comfort.md)
+- [DDR動画の企画書](plans/ddr.md)
+- [決定の記録](docs/decisions/)
+
+追加するときは、次を使います。
 
 - [ノウハウ集の書き方](knowledge/README.md)
 - [企画書のひな型](plans/template.md)

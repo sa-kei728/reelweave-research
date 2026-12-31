@@ -4,7 +4,7 @@
 
 ## Project
 
-reelweave-research holds the research, the know-how, and the plans whose conclusions set the features of reelweave. The research has not started yet: start from `README.md`.
+reelweave-research holds the research, the know-how, and the plans whose conclusions set the features of reelweave. The research goes one question at a time: start from `README.md`, which links to the results so far.
 
 Keep everything here fit for a public repository, also in commits, issues, and pull requests: no personal data, no information about an employer, and no links that only the owner can open. Never commit recordings, music, or images of games.
 
